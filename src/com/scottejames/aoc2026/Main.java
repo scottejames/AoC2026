@@ -1,6 +1,7 @@
 package com.scottejames.aoc2026;
 
 import com.scottejames.aoc2026.day1.DayOne;
+import com.scottejames.aoc2026.day2.DayTwo;
 import com.scottejames.aoc2026.util.AbstractDay;
 
 import java.io.IOException;
@@ -8,7 +9,7 @@ import java.io.IOException;
 public class Main {
     public static void main(String[] args) throws IOException {
 
-        AbstractDay day = new DayOne();
+        AbstractDay day = new DayTwo();
 
         String solnOne = day.solvePart1();
         String solnTwo = day.solvePart2();
