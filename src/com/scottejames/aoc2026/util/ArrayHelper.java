@@ -70,4 +70,7 @@ public class ArrayHelper {
         return result.stream().mapToInt(i->i).toArray();
 
     }
+    public static List<String> lines(String map) {
+        return List.of(map.split("\n"));
+    }
 }
